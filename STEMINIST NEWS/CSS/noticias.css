@@ -1,0 +1,250 @@
+:root {
+    --background: #F8F8F8;
+    --text: #0D0D0D;
+    --accent: #65000B;
+    --accent-opacity: rgba(101, 0, 11, 0.8);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Serif Text', serif;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--background);
+    padding: 20px 40px;
+    box-shadow: 0 2px 8px rgba(13,13,13,0.03);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo img {
+    width: 42px;
+    height: auto;
+}
+
+.site-title {
+    font-size: 2rem;
+    letter-spacing: -1px;
+    color: var(--text);
+}
+
+.site-title em {
+    font-style: italic;
+    color: var(--accent);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 1.1rem;
+    transition: color 0.2s;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links li a.active,
+.nav-links li a:hover {
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent-opacity);
+}
+
+.subscribe {
+    background: var(--accent-opacity);
+    color: #fff;
+    border: none;
+    border-radius: 22px;
+    padding: 9px 22px;
+    font-size: 1rem;
+    font-family: 'DM Serif Text', serif;
+    cursor: pointer;
+    transition: background 0.2s, opacity 0.2s;
+    opacity: 0.9;
+}
+
+.subscribe:hover {
+    opacity: 1;
+    background: var(--accent);
+}
+
+/* Conteúdo principal */
+main {
+    flex-grow: 1;
+}
+
+/* Lista de notícias */
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 42px;
+    max-width: 900px;
+    margin: 48px auto 80px auto;
+    padding: 0 14px;
+}
+
+.news-card {
+    background: #fff;
+    box-shadow: 0 1px 14px rgba(13,13,13,0.06);
+    border-radius: 18px;
+    padding: 30px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    transition: box-shadow 0.2s;
+}
+
+.news-card:hover {
+    box-shadow: 0 6px 25px rgba(101, 0, 11, 0.25);
+}
+
+.news-card .title {
+    font-family: 'DM Serif Text', serif;
+    font-style: italic;
+    font-size: 1.85rem;
+    color: var(--text);
+}
+
+.news-card p {
+    font-size: 1.1rem;
+    color: var(--text);
+    line-height: 1.4;
+}
+
+.read-more {
+    align-self: flex-start;
+    background: var(--accent-opacity);
+    color: #fff;
+    border-radius: 24px;
+    padding: 14px 34px;
+    font-family: 'DM Serif Text', serif;
+    font-size: 1.12rem;
+    text-decoration: none;
+    transition: background 0.2s, opacity 0.2s;
+    opacity: 0.9;
+    user-select: none;
+}
+
+.read-more:hover {
+    opacity: 1;
+    background: var(--accent);
+}
+
+/* Rodapé */
+footer {
+    background: var(--background);
+    color: #666;
+    text-align: center;
+    padding: 32px 0 18px 0;
+    font-size: 1rem;
+    border-top: 1px solid #ececec;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.footer-logo-link {
+    display: inline-block;
+    margin-bottom: 6px;
+    transition: transform 0.2s;
+}
+
+.footer-logo-link:hover {
+    transform: scale(1.08);
+}
+
+.footer-logo {
+    width: 100px;
+    height: auto;
+    cursor: pointer;
+}
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    margin-left: 600px;
+}
+
+.search-input {
+    font-family: 'DM Serif Text', serif;
+    font-size: 1rem;
+    padding: 9px 13px;
+    border: 1px solid #ececec;
+    border-radius: 20px 0 0 20px;
+    background: #fff;
+    color: var(--text);
+    outline: none;
+    width: 150px;
+    transition: border-color 0.2s;
+}
+
+.search-input:focus {
+    border-color: var(--accent);
+}
+
+.search-btn {
+    background: var(--accent-opacity);
+    color: #fff;
+    border: none;
+    border-radius: 0 20px 20px 0;
+    padding: 9px 17px;
+    font-size: 1.1rem;
+    font-family: 'DM Serif Text', serif;
+    cursor: pointer;
+    opacity: 0.88;
+    transition: background 0.2s, opacity 0.2s;
+}
+
+.search-btn:hover {
+    opacity: 1;
+    background: var(--accent);
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+    .news-list {
+        gap: 30px;
+        padding: 0 12px;
+        margin: 36px auto 60px auto;
+    }
+
+    .news-card {
+        padding: 26px 22px;
+    }
+
+    .news-card .title {
+        font-size: 1.5rem;
+    }
+
+    .read-more {
+        padding: 13px 26px;
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,223 @@
+:root {
+    --background: #F8F8F8;
+    --text: #0D0D0D;
+    --accent: #65000B;
+    --accent-opacity: rgba(101, 0, 11, 0.8);
+}
+
+/* Reset básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Serif Text', serif;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    max-width: 830px;
+    margin: 48px auto 72px auto;
+    padding: 0 15px;
+    font-family: 'DM Serif Text', serif;
+}
+
+h1 {
+    font-style: italic;
+    font-weight: 400;
+    font-size: 2.9rem;
+    color: var(--text);
+    margin-bottom: 24px;
+    line-height: 1.15;
+    letter-spacing: -0.9px;
+}
+
+h2, h3 {
+    font-style: italic;
+    margin-top: 48px;
+    margin-bottom: 22px;
+    color: var(--text);
+}
+
+p {
+    font-size: 1.14rem;
+    color: var(--text);
+    line-height: 1.65;
+    margin-bottom: 22px;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    transition: color 0.2s, border-bottom-color 0.2s;
+}
+
+a:hover {
+    color: #3b0006;
+    border-bottom-color: #3b0006;
+}
+
+figure {
+    margin: 42px 0;
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(101,0,11,0.18);
+}
+
+figcaption {
+    font-size: 0.91rem;
+    color: #666;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 36px;
+    font-size: 1rem;
+    border: 1px solid var(--accent);
+    padding: 9px 17px;
+    border-radius: 20px;
+    color: var(--accent);
+    font-family: 'DM Serif Text', serif;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    background-color: var(--accent);
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--background);
+    padding: 20px 40px;
+    box-shadow: 0 2px 8px rgba(13,13,13,0.03);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo img {
+    width: 30px;
+    height: auto;
+}
+
+.site-title {
+    font-size: 2rem;
+    letter-spacing: -1px;
+    color: var(--text);
+}
+
+.site-title em {
+    font-style: italic;
+    color: var(--accent);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 1.1rem;
+    transition: color 0.2s;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links li a.active,
+.nav-links li a:hover {
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent-opacity);
+}
+
+.subscribe {
+    background: var(--accent-opacity);
+    color: #fff;
+    border: none;
+    border-radius: 22px;
+    padding: 9px 22px;
+    font-size: 1rem;
+    font-family: 'DM Serif Text', serif;
+    cursor: pointer;
+    transition: background 0.2s, opacity 0.2s;
+    opacity: 0.9;
+}
+
+.subscribe:hover {
+    opacity: 1;
+    background: var(--accent);
+}
+.footer-logo {
+    width: 100px;
+    height: auto;
+    cursor: pointer;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    margin-left: 600px;
+}
+
+.search-input {
+    font-family: 'DM Serif Text', serif;
+    font-size: 1rem;
+    padding: 9px 13px;
+    border: 1px solid #ececec;
+    border-radius: 20px 0 0 20px;
+    background: #fff;
+    color: var(--text);
+    outline: none;
+    width: 150px;
+    transition: border-color 0.2s;
+}
+
+.search-input:focus {
+    border-color: var(--accent);
+}
+
+.search-btn {
+    background: var(--accent-opacity);
+    color: #fff;
+    border: none;
+    border-radius: 0 20px 20px 0;
+    padding: 9px 17px;
+    font-size: 1.1rem;
+    font-family: 'DM Serif Text', serif;
+    cursor: pointer;
+    opacity: 0.88;
+    transition: background 0.2s, opacity 0.2s;
+}
+
+.search-btn:hover {
+    opacity: 1;
+    background: var(--accent);
+}
